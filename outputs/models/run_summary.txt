@@ -1,0 +1,11 @@
+Financial-news sentiment and market behaviour - run summary
+Data: financial phrasebank, 5,842 sentences (neutral 3,130 / positive 1,852 / negative 860); market panel, 4,720 ticker-days, 25 tickers, 2021-10-27 to 2022-09-28
+Sentiment model: TF-IDF (5,000 features, 1-2 grams) + LogisticRegression; split test_size=0.2, random_state=42, stratify=y; train 4673 / test 1169 sentences
+Test accuracy (LogisticRegression): 0.7100
+Test accuracy (MultinomialNB): 0.7134
+Test macro F1 (LogisticRegression): 0.5647
+Test macro OvR ROC-AUC (LogisticRegression): 0.8472
+Majority-class baseline accuracy: 0.5355
+Market link (n=4720): Pearson r with next-day return - FinBERT 0.0162, VADER 0.0001, TextBlob 0.0032 - all near zero
+Next-day direction from sentiment (chronological test, n=944): accuracy 0.5508 vs majority baseline 0.5530 - sentiment does not predict direction
+Headline: the sentiment classifier works, but daily sentiment scores do not predict next-day returns or direction in this panel.
