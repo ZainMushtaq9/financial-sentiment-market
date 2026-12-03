@@ -1,0 +1,2 @@
+model,roc_auc_macro_ovr
+LogisticRegression,0.8472

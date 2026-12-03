@@ -1,0 +1,3 @@
+model,test_ticker_days,accuracy,baseline_accuracy
+LogisticRegression (sentiment features),944,0.5508,0.553
+DummyMajority,944,0.553,0.553

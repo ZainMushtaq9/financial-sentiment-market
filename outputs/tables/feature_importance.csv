@@ -1,0 +1,31 @@
+sentiment,word,coefficient
+negative,down,3.3124
+negative,lower,2.1359
+negative,decreased,1.9881
+negative,fall,1.9209
+negative,short,1.8415
+negative,fell,1.4126
+negative,cut,1.3992
+negative,off,1.3972
+negative,bearish,1.3011
+negative,weak,1.2798
+neutral,is,2.6143
+neutral,the,2.4013
+neutral,approximately,1.6253
+neutral,and,1.5958
+neutral,includes,1.4285
+neutral,will,1.3337
+neutral,be,1.1772
+neutral,will be,1.1708
+neutral,development,1.1036
+neutral,of,1.0872
+positive,up,2.7995
+positive,increase,2.5854
+positive,increased,2.564
+positive,rose,2.5342
+positive,long,2.4593
+positive,positive,2.2324
+positive,up from,2.1783
+positive,grew,2.0679
+positive,buy,2.0553
+positive,rose to,1.9373

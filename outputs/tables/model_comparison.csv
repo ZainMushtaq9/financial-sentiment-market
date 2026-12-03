@@ -1,0 +1,4 @@
+model,accuracy,balanced_accuracy,f1_macro,f1_weighted
+LogisticRegression,0.71,0.5637,0.5647,0.6813
+MultinomialNB,0.7134,0.5579,0.5577,0.6757
+DummyMajority,0.5355,0.3333,0.2325,0.3735
